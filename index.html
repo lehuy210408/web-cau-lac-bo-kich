@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu lạc bộ kịch </title>
+</head>
+<body>
+    <p>Câu lạc bộ kịch hậu trường</p>
+    <header>
+        <ul>
+        <li><a href="#vodien">Vở diễn </a> </li>
+        <li><a href="#nhan-ve">Nhận vé</a></li>
+        </ul>
+    </header>
+    <main>
+        <h1>Đê, diễn cuối năm: Chiếc Ô Bỏ Quên</h1>
+        <h2>Vở diễn</h2>
+        <p>Vở kịch ngắn 50 phút về một chiếc ô bị bỏ quên ở nhà chờ xe buýt và ba người cùng đi tìm chủ của nó.</p>
+        <ul>
+            <li> Ngày diễn: thứ sáu, 18 tháng 12</li>
+            <li> Nơi diễn: hội trường tầng 3, nhà B</li>
+        </ul>
+        <h2>Nhận vé mời</h2>
+        <p>Vé miễn phí, mỗi bạn nhận tối đa 2 vé.</p>
+        <form action="/nhan-ve" method="post">
+        <p>
+        <label for="ho-ten">Nhập họ và tên</label>
+        <input type="text" name="ho-ten" id="ho-ten" required>
+        </p>
+        <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="abc@gmail.com" required>
+        </p>
+        <p>Suất diễn</p>
+        <p><label for="suat-dien">Suất 19 giờ</label>
+        <input type="radio" id="suat-dien-19h" name="suat-dien"></p>
+        <p>
+            <label for="suat-dien">Suất 21 giờ</label>
+            <input type="radio" id="suat-dien-21h" name="suat-dien">
+        </p>
+        <p>
+        <label for="so-ve">Số vé</label>
+        <input type="number" id="so-ve" name="so-ve" required>
+        </p>
+        <p>
+        <button>Nhận vé</button>
+        </p>
+        </form>
+    </main>
+    <footer>Vé gửi qua email trước đêm diễn 2 ngày</footer>
+</body>
+</html>
